@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title>DeepBlue logo</title>
+  <circle cx="256" cy="256" r="170" fill="#149fc1"/>
+  <path
+    d="M182 202c14 14 36 14 50 0s36-14 50 0 36 14 50 0 36-14 50 0"
+    fill="none"
+    stroke="#ffffff"
+    stroke-linecap="round"
+    stroke-width="18"
+  />
+  <path
+    d="M182 256c14 14 36 14 50 0s36-14 50 0 36 14 50 0 36-14 50 0"
+    fill="none"
+    stroke="#ffffff"
+    stroke-linecap="round"
+    stroke-width="18"
+  />
+  <path
+    d="M182 310c14 14 36 14 50 0s36-14 50 0 36 14 50 0 36-14 50 0"
+    fill="none"
+    stroke="#ffffff"
+    stroke-linecap="round"
+    stroke-width="18"
+  />
+</svg>
